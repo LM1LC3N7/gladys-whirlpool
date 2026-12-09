@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Whirlpool, Maytag and KitchenAid (no logo: use of the marks needs written consent)
@@ -86,7 +88,8 @@ the notes of the version's GitHub Release.
   was waiting for it: never a second request. A command met by a 429 says
   the integration is paused.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-whirlpool/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-whirlpool/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-whirlpool/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-whirlpool/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-whirlpool/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-whirlpool/releases/tag/v0.1.1

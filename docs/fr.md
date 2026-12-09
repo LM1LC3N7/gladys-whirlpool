@@ -160,3 +160,5 @@ inattendue, session refusée et son prochain essai) lié à une empreinte
 courte (HMAC, 4 caractères) du compte et du mot de passe, qui sert seulement
 à voir qu'ils ont changé. Ni l'e-mail ni le mot de passe. Rien
 n'est envoyé ailleurs qu'au cloud Whirlpool.
+
+Whirlpool, Maytag et KitchenAid et leurs logos sont des marques de Whirlpool Corporation, de ses filiales ou de leurs titulaires respectifs. Cette intégration est non officielle, sans lien avec Whirlpool Corporation ni ses filiales, et non approuvée par elles.

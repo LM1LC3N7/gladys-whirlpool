@@ -62,3 +62,5 @@ SOFTWARE.
 - [LM1LC3N7/gladys-hubspace](https://github.com/LM1LC3N7/gladys-hubspace)
   (Apache-2.0), a sibling integration: the structure of the app, the
   publisher, the store and the tests.
+
+Whirlpool, Maytag and KitchenAid and their logos are trademarks of Whirlpool Corporation, its affiliates or their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Whirlpool Corporation or its affiliates.

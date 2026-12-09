@@ -65,6 +65,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (forbidden): https://www.whirlpoolcorp.com/legal-notice.html says the marks (Whirlpool, Maytag, other owners) must not be used without express prior written consent; holders read there (Whirlpool Corporation and affiliates); whirlpool.com, maytag.com, kitchenaid.com answer 403 (not bypassed). Trademark notice added.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-whirlpool:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

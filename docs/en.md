@@ -149,3 +149,5 @@ locked account, unexpected answer, refused session and its next try) tied to
 a short fingerprint (HMAC, 4 characters) of the account and password,
 used only to see that they changed. Neither the e-mail nor
 the password. Nothing is sent anywhere but the Whirlpool cloud.
+
+Whirlpool, Maytag and KitchenAid and their logos are trademarks of Whirlpool Corporation, its affiliates or their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Whirlpool Corporation or its affiliates.
